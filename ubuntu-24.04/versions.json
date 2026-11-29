@@ -1,0 +1,10 @@
+{
+  "captured": "2026-11-09",
+  "windows_terminal": "1.24.12741.0",
+  "ubuntu": "24.04",
+  "shell": "bash",
+  "neovim": "0.12.6",
+  "terminal_scheme": "OneDark",
+  "neovim_scheme": "everforest",
+  "font": "Windows Terminal inherited default; no custom font configured for Ubuntu profile"
+}
