@@ -7,8 +7,8 @@ Set up LazyVim on Linux or WSL, and optionally apply the matching Windows Termin
 Run these commands in Bash on Linux or inside the WSL distribution you want to configure. Use a Linux directory such as your home directory for the checkout.
 
 ```bash
-git clone https://github.com/andretosi/dotfiles-public.git
-cd dotfiles-public
+git clone https://github.com/andretosi/dotfiles.git
+cd dotfiles
 ```
 
 Git is enough to clone the public repository. For a fork or another copy, use its URL.
